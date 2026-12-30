@@ -1,0 +1,15 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="49.5109" height="172.708" viewBox="0 0 49.5109 172.708" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="fig">
+<rect id="Rectangle 13" x="1.50007" y="1.5" width="46.5109" height="169.708" rx="23.2554" stroke-width="3" stroke="#E889A1"/>
+<g id="Intersect">
+<use xlink:href="#stroke0_0_6" fill="#E889A1"/>
+<mask id="stroke1_0_6" fill="white">
+<use xlink:href="#stroke0_0_6"/>
+</mask>
+<path d="M47.918 16.0039C48.9467 18.725 49.5108 21.6746 49.5108 24.7559V147.953C49.5107 161.625 38.4277 172.708 24.7559 172.708C11.084 172.708 0.000199668 161.625 6.61314e-05 147.953V24.7559C6.61314e-05 21.6746 0.564181 18.725 1.59284 16.0039H47.918Z" stroke-width="6" stroke="#E889A1" mask="url(#stroke1_0_6)"/>
+</g>
+</g>
+<defs>
+<path id="stroke0_0_6" d="M47.918 16.0039C48.9467 18.725 49.5108 21.6746 49.5108 24.7559V147.953C49.5107 161.625 38.4277 172.708 24.7559 172.708C11.084 172.708 0.000199668 161.625 6.61314e-05 147.953V24.7559C6.61314e-05 21.6746 0.564181 18.725 1.59284 16.0039H47.918Z"/>
+</defs>
+</svg>
